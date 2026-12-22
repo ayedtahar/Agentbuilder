@@ -6,3 +6,6 @@ dist
 # pour qu'un fichier d'environnement créé par erreur ne parte pas en commit.
 .env
 .env.*
+
+# Fichiers locaux des assistants de code, jamais versionnés.
+CLAUDE.md

@@ -2,12 +2,10 @@
 
 ## Commits
 
-- **Auteur** : `Ayed <ayedt34@gmail.com>`. Tous les commits du dépôt portent
-  ce nom, y compris ceux écrits en binôme avec un modèle.
-- **Aucune ligne `Claude-Session:`** dans les messages. Ces liens de session
-  n'ont pas leur place dans l'historique.
-- La ligne `Co-Authored-By: Claude …` reste admise : c'est une attribution
-  sans lien, qui ne change pas l'auteur du commit.
+- **Auteur** : `ayedtahar`, avec l'adresse `noreply` de GitHub. Aucune adresse
+  personnelle dans les commits ni dans les fichiers.
+- **Aucune ligne d'attribution** (`Co-Authored-By`, lien de session) dans les
+  messages.
 
 ## Clé API
 
